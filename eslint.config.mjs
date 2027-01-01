@@ -16,6 +16,20 @@ export default defineConfig(
     jsx: false,
   }),
   {
+    rules: {
+      '@stylistic/list-style': ['error', {
+        'singleLine': { maxItems: 3 },
+        'multiLine': { minItems: 1 },
+        'overrides': {
+          'ArrayExpression': 'off',
+          'JSONArrayExpression': 'off',
+          'ExportNamedDeclaration': { 'singleLine': { maxItems: 12 } },
+          'ImportDeclaration': { 'singleLine': { maxItems: 12 } },
+        },
+      }],
+    },
+  },
+  {
     ignores: [
       '.tsimp/**',
       '.vscode/**',
@@ -34,7 +48,6 @@ export default defineConfig(
       '@stylistic': stylistic,
     },
     rules: {
-      '@stylistic/array-bracket-spacing': 'off',
       '@stylistic/no-multiple-empty-lines': ['error', { 'max': 2 }],
       '@stylistic/quotes': ['error', 'single', { 'avoidEscape': true, 'allowTemplateLiterals': 'avoidEscape' }],
       '@stylistic/space-before-function-paren': ['error', 'always'],
@@ -71,9 +84,7 @@ export default defineConfig(
       'tsdoc': tsdocPlugin,
     },
     rules: {
-      '@stylistic/array-bracket-spacing': 'off',
       '@stylistic/no-multiple-empty-lines': ['error', { 'max': 2 }],
-      '@stylistic/object-curly-newline': ['error', { 'ObjectExpression': { 'minProperties': 3 } }],
       '@stylistic/quotes': ['error', 'single', { 'avoidEscape': true, 'allowTemplateLiterals': 'avoidEscape' }],
       '@stylistic/space-before-function-paren': ['error', 'always'],
       'no-var': 'error',

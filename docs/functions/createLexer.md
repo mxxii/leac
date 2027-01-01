@@ -10,7 +10,8 @@
 function createLexer(
    rules: Rules, 
    state?: string, 
-   options?: Options): Lexer;
+   options?: Options
+): Lexer;
 ```
 
 Create a lexer function.

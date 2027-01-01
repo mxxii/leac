@@ -53,12 +53,8 @@ await bench
     () => {
       const options: Options = { lineNumbers: false };
       return createLexer([
-        {
-          name: 'a', regex: /a/, replace: 'A',
-        },
-        {
-          name: 'b', regex: /b/, replace: 'B',
-        },
+        { name: 'a', regex: /a/, replace: 'A' },
+        { name: 'b', regex: /b/, replace: 'B' },
       ], options);
     },
   )
@@ -194,15 +190,9 @@ await bench
     () => {
       const options: Options = { lineNumbers: false };
       return createLexer([
-        {
-          name: 'a', regex: /a/, replace: 'A',
-        },
-        {
-          name: 'b', regex: /b/, replace: 'B',
-        },
-        {
-          name: 'c', regex: /c/, replace: 'C',
-        },
+        { name: 'a', regex: /a/, replace: 'A' },
+        { name: 'b', regex: /b/, replace: 'B' },
+        { name: 'c', regex: /c/, replace: 'C' },
       ], options);
     },
   )
@@ -211,15 +201,9 @@ await bench
     () => {
       const options: Options = { lineNumbers: false };
       return createLexer([
-        {
-          name: 'a', regex: /a/y, replace: 'A',
-        },
-        {
-          name: 'b', regex: /b/y, replace: 'B',
-        },
-        {
-          name: 'c', regex: /c/y, replace: 'C',
-        },
+        { name: 'a', regex: /a/y, replace: 'A' },
+        { name: 'b', regex: /b/y, replace: 'B' },
+        { name: 'c', regex: /c/y, replace: 'C' },
       ], options);
     },
   )
